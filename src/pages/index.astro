@@ -1,11 +1,47 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const name = "Puya Amiri";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{name} | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Puya Amiri, software engineer and researcher." />
+    <meta name="viewport" content="width=device-width" />
+  </head>
+
+  <body>
+    <main>
+      <h1>{name}</h1>
+
+      <p>
+        Software engineer and researcher working on high-performance computing,
+        embedded systems, compiler construction, FPGA-based systems, and accelerator
+        control systems.
+      </p>
+
+      <h2>About</h2>
+      <p>
+        I work on software and hardware-oriented systems, including C/C++,
+        compiler development, signal processing, FPGA-based platforms, and
+        control systems for large-scale accelerator facilities.
+      </p>
+
+      <h2>Projects</h2>
+      <ul>
+        <li>Compiler development for heterogeneous computing</li>
+        <li>AMD Versal / AI Engine research</li>
+        <li>FPGA and embedded systems projects</li>
+        <li>Control systems software</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>
+        GitHub: <a href="https://github.com/pooyaww">pooyaww</a>
+      </p>
+      <p>
+        LinkedIn: <a href="https://www.linkedin.com/in/pooyaww">LinkedIn profile</a>
+      </p>
+    </main>
+  </body>
+</html>
